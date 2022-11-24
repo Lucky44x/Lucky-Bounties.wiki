@@ -28,6 +28,12 @@ Then you can register the EventHandlers through the LuckyBountiesAPI-Instance by
     }
 ```
 
+## Deregister Events
+To "deregister" Events from the API, you can simply call `LuckyBountiesAPI.deregisterEvents(Listener listener)`
+```java
+api.deregisterEvents(bountiesEventExampleInstance);
+``` 
+
 # Events
 ## BountiesEvent
 The `BountiesEvent` is the base-class of all bounty events. It only has one Variable: `boolean cancelled` and it's setter `setCancelled()` and getter `isCancelled()` This works like it's Bukkit counterpart, and will cancel an event when true.   
