@@ -34,7 +34,7 @@ The `BountiesEvent` is the base-class of all bounty events. It only has one Vari
 
 ***
    
-## BountySetEvent and EcoBountySetEvent : BountiesEvent
+## BountySetEvent and EcoBountySetEvent
 _Will be called when a bounty is set through commands or GUI_
 The BounytSet- and EcoBountySet- Events are almost identical, except for their payment:   
    
@@ -52,7 +52,7 @@ EcoBountySetEvent
 
 ***
 
-## BountyRemoveEvent and EcoBountyRemoveEvent : BountiesEvent 
+## BountyRemoveEvent and EcoBountyRemoveEvent 
 _Will be called when a bounty is removed through the GUI or through commands_
 
 * `public final Player remover`                     The Player who removed the bounty
@@ -61,7 +61,7 @@ _Will be called when a bounty is removed through the GUI or through commands_
 
 ***
 
-## BountyCollectEvent : BountiesEvent
+## BountyCollectEvent
 _Will be called when a player kills another player with a bounty on their head_   
 
 * `public final Player collector`               The Player who killed the other Player and will now collect the bounties
