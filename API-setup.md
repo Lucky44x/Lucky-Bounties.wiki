@@ -5,7 +5,7 @@ Since I have no idea how I can set up a maven repository for the API, I just inc
 # Adding the API to your Project
 To use the API, you have to use LuckyBounties 2.5 or above. Otherwise you will not be able to use Events and some other features  
 
-To integrate the API in your maven project, you can add the LuckyBounties.jar as a local dependency. _(NOTE: It will not be included in your package)_
+To integrate the API in your maven project, you have to add the LuckyBounties.jar file in some folder in your project files. You can then add the LuckyBounties.jar as a local dependency. _(NOTE: It will not be included in your package, but rather will take the plugin jar when running on the server. I'm 100% certain this is bad practice, but I don't know another method, if any of you know one, please tell me)_
 ```xml
 <!-- Adds LuckyBounties as a dependency -->  
 <dependency>  
