@@ -17,7 +17,7 @@ To integrate the API in your maven project, you have to add the LuckyBounties.ja
 </dependency>
 ```
 
-Now, We have to make sure we add LuckyBounties as a dependency or soft-dependency for out plugin in the `plugin.yml` file
+Now, We have to make sure we add LuckyBounties as a dependency or soft-dependency for our plugin in the `plugin.yml` file
 ```yaml
 depend: [LuckyBounties]
 ```
