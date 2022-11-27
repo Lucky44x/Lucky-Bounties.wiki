@@ -1,10 +1,10 @@
 # API-Plugin-Access
-Currently the API is mostly focused on the addition of Functionality through Commands and Events, but the general Functionality has been somewhat lacking behind. However: Integrating new "General-Functions" into the API is really easy, since it doesn't require an Update to the Plugin itself, but rather only to the API, so there will be frequent updates to it.
+Currently the API is mostly focused on the addition of Functionality through Commands and Events, but the general Functionality has been somewhat lacking behind. However: Integrating new "General-Functions" into the API is really easy, since it doesn't require an Update to the Plugin itself, but rather only to the API, so there will be frequent updates to it. **NOTE:** Neither the set nor the remove methods will trigger the API's Events
 
 ## Getting Bounties
 Since there is no way to specifically select one singular bounty except for indexes, I decided to only implement getBounties : BountyData[] which returns all bounties on a Player, and getEcoBounty : EcoBountyData which returns the Eco-Bounty of a Player   
-to get all Bounties on a Player call `LuckyBountiesAPI.getBounties(Player/UUID target)`   
-to get the Eco-Bounty of a Player call `LuckyBountiesAPI.getEcoBounty(Player/UUID target)`
+to get all Bounties on a Player call `LuckyBountiesAPI.getBounties(Player/UUID target)`      (will return null when the player has no bounties)
+to get the Eco-Bounty of a Player call `LuckyBountiesAPI.getEcoBounty(Player/UUID target)`   (will return null when the player has no eco-bounty)
 
 ## Setting Bounties
 There are 3 ways to add a bounty, each of which has 2 methods, one with a UUID-Object target, and one with a Player-Object as the target:   
@@ -24,3 +24,7 @@ The API gives you the option, to select a random bounty from a Player (NOTE: The
 * `LuckyBountiesAPI.getRandomBounty(double chance)`                        returns a random bounty from a random Player
 * `LuckyBountiesAPI.getRandomBounty(Player player, double chance)`         returns a random bounty from the given Player
 * `LuckyBountiesAPI.getRandomBounty(UUID playerUUID, double chance)`       returns a random bounty from the given Player
+
+##Other small stuff
+You can check wether or not the Vault-Integration is enabled, by calling `LuckyBountiesAPI.isVaultEnabled()` which will return true or false   
+The same also goes for the PlaceHolderAPI: `LuckyBountiesAPI.isPlaceHolderAPIEnabled()` will return true or false
