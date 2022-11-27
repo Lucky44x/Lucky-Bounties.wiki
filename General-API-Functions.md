@@ -25,6 +25,6 @@ The API gives you the option, to select a random bounty from a Player (NOTE: The
 * `LuckyBountiesAPI.getRandomBounty(Player player, double chance)`         returns a random bounty from the given Player
 * `LuckyBountiesAPI.getRandomBounty(UUID playerUUID, double chance)`       returns a random bounty from the given Player
 
-##Other small stuff
+## Other small stuff
 You can check wether or not the Vault-Integration is enabled, by calling `LuckyBountiesAPI.isVaultEnabled()` which will return true or false   
 The same also goes for the PlaceHolderAPI: `LuckyBountiesAPI.isPlaceHolderAPIEnabled()` will return true or false
