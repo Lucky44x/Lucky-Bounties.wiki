@@ -5,7 +5,7 @@ Since I have no idea how I can set up a maven repository for the API, I just inc
 # Adding the API to your Project (IntelliJ)
 go to ```File/ProjectStructure/libraries```, add a new library of type Java and select LuckyBounties.jar
 
-#Adding the API to your Project (Maven)
+# Adding the API to your Project (Maven)
 you can add the API as a maven dependency by adding it as a local dependency:
 ```xml
 <dependency>
