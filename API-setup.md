@@ -7,14 +7,14 @@ go to ```File/ProjectStructure/libraries```, add a new library of type Java and 
 
 #Adding the API to your Project (Maven)
 you can add the API as a maven dependency by adding it as a local dependency:
-```maven
-        <dependency>
-            <groupId>de.lucky44.api.luckybounties</groupId>
-            <artifactId>LuckyBountiesAPI</artifactId>
-            <version>2.5</version>
-            <scope>system</scope>
-            <systemPath>${basedir}/lib/LuckyBounties.jar</systemPath>
-        </dependency>
+```xml
+<dependency>
+    <groupId>de.lucky44.api.luckybounties</groupId>
+    <artifactId>LuckyBountiesAPI</artifactId>
+    <version>2.5</version>
+    <scope>system</scope>
+    <systemPath>${basedir}/lib/LuckyBounties.jar</systemPath>
+</dependency>
 ```
 BUT: I'm 100% sure that this is bad practice and should be avoided
 
