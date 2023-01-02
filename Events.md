@@ -1,42 +1,34 @@
 # Events
-Events in the LuckyBounties-API behave just like Bukkit-Events. They are contained in a class which implements `Bukkit.Events.Listener`
-and are marked by the `@BountiesEventHandler`
+Events in the LuckyBounties-API behave just like Bukkit-Events, because they are basically Bukkit-Events. They are contained in a class which implements `Bukkit.Events.Listener`
+and are marked by the `@EventHandler`
 
 # Creating Event-Methods
 Event-Methods (or subscribers) can only be created in classes that implement Bukkit's EventListener, and are created like a bukkit eventHandler:
-They are Methods that have one Parameter of type `BountiesEvent` and are annotated with the `@BountiesEventHandler` Annotation   
+They are Methods that have one Parameter of type `BountiesEvent` and are annotated with the `@EventHandler` Annotation   
 
 ```java
 import org.bukkit.event.Listener;
-import de.lucky44.api.luckybounties.events.BountiesEventHandler;
 
 public class bountiesEventExample implements Listener{
 
-   @BountiesEventHandler
+   @EventHandler
    public void onBountySet(BountySetEvent event){
        event.setter.sendMessage(ChatColor.RED + "This action is blocked!");
        event.setCancelled(true);
    }
 }
 ```
-Then you can register the EventHandlers through the LuckyBountiesAPI-Instance by calling the Method `registerEvents(Listener listener)`
+Since they are Bukkit events, you can register the eventlistener like any other Bukkit event listener
 ```java
     @Override
     public void onEnable(){
-        api = new LuckyBountiesAPI(this);
-        api.registerEvents(new bountiesEventExample());
+       Bukkit.getServer().getPluginManager().registerEvents(new bountiesEventExample(), this);
     }
 ```
 
-## Deregister Events
-To "deregister" Events from the API, you can simply call `LuckyBountiesAPI.deregisterEvents(Listener listener)`
-```java
-api.deregisterEvents(bountiesEventExampleInstance);
-``` 
-
 # Events
 ## BountiesEvent
-The `BountiesEvent` is the base-class of all bounty events. It only has one Variable: `boolean cancelled` and it's setter `setCancelled()` and getter `isCancelled()` This works like it's Bukkit counterpart, and will cancel an event when true.   
+The `BountiesEvent` is the base-class of all bounty events. It only has one Variable: `boolean cancelled` and it's setter `setCancelled()` and getter `isCancelled()` it also extends the Bukkit.Event class, to make it compatible with the Bukkit event structure
 
 ***
    
