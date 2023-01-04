@@ -66,3 +66,4 @@ _Will be called when a player kills another player with a bounty on their head_
 * `public final Player killed`                  The killed Player
 * `public final EcoBountyData ecoBounty`        The Eco-Bounty on the killed Player's head (If there is none: null)
 * `public final BountyData[] droppedBounties`   The Bounties the killed Player will drop
+* `public String getBountiesString()`           Returns the collected item-bounties in form of a String (useful for discordsrv for example)
