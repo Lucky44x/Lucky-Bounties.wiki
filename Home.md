@@ -1,5 +1,4 @@
 # LuckyBounties
-## test
 LuckyBounties is a small plugin, enabling players to set bounties on each other.
 My goal was to make it as easy to use as possible, so basically everything is controlled via GUIs
 
